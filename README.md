@@ -16,7 +16,7 @@ project/
 ```
 
 ## 环境依赖
-- Node.js 18+
+- Node.js 20+
 - pnpm（推荐，Node 自带 corepack 可启用）
 
 ## 安装与启动
